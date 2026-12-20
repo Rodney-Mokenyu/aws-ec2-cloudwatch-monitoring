@@ -1,0 +1,7 @@
+#!/bin/bash
+
+aws cloudwatch set-alarm-state \
+  --alarm-name "EC2-High-CPU-Alarm" \
+  --state-value ALARM \
+  --state-reason "Testing SNS email notification" \
+  --region ap-southeast-7
